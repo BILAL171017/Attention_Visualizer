@@ -1,0 +1,7 @@
+torch
+gradio
+plotly
+fastapi
+uvicorn
+pydantic
+numpy
